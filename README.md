@@ -15,7 +15,7 @@ but isn't required.
 ## Install
 
 1. Open the [latest release](../../releases/latest) and download
-   **`Clip Studio Setup x.y.z.exe`** (about 80 MB).
+   **`Clip-Studio-Setup-x.y.z.exe`** (about 80 MB).
 2. Run it. Windows may show **"Windows protected your PC"** because the
    installer isn't signed: click **More info → Run anyway**.
 3. It installs for your Windows account only (no admin prompt) and opens
